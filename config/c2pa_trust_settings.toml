@@ -1,0 +1,9 @@
+# Official c2patool strict verification settings.
+# Forces cryptographic trust-anchor validation against the C2PA Conformance Trust List
+# (populated via `c2patool init trust`, NOT the frozen legacy ITL) and live OCSP revocation checks.
+
+[verify]
+verify_after_reading = true
+verify_trust = true
+ocsp_fetch = true
+remote_manifest_fetch = true

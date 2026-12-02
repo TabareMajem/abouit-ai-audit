@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run unit tests
+        run: pytest -v
+      - name: Verify strict trust config present
+        run: |
+          grep -q "verify_trust = true" config/c2pa_trust_settings.toml
+          grep -q "ocsp_fetch = true" config/c2pa_trust_settings.toml
+      - name: Verify no non-isolated API key lookups in adapters
+        run: |
+          ! grep -rnE "OPENAI_API_KEY|GOOGLE_API_KEY|ANTHROPIC_API_KEY" adapters/ | grep -v "ABOUIT_AUDIT_"
+
+  trust-selfcheck:
+    # End to end with the real pinned c2patool and the official trust lists, on public data only (no keys).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Install pinned c2patool (SHA-256 checked)
+        run: sudo bash deploy/install_c2patool.sh
+      - name: Fetch official C2PA signer + TSA trust lists
+        run: python audit.py init-trust
+      - name: Genuine signed AI sample must read TRUSTED + AI assertion
+        run: bash deploy/trust_selfcheck.sh python

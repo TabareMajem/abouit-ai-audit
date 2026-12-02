@@ -1,0 +1,13 @@
+.env
+.git
+.venv
+venv
+__pycache__
+.pytest_cache
+receipts
+artifacts
+config/c2pa-trust-list.pem
+config/c2pa-tsa-trust-list.pem
+config/c2pa_effective.toml
+*.tsr
+*.tsq

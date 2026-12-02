@@ -1,0 +1,245 @@
+{
+  "active_manifest": "urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb",
+  "manifests": {
+    "urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb": {
+      "assertions": [
+        {
+          "created": true,
+          "data": {
+            "actions": [
+              {
+                "action": "c2pa.created",
+                "description": "Created by Pixel Camera.",
+                "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/computationalCapture"
+              }
+            ]
+          },
+          "label": "c2pa.actions.v2"
+        },
+        {
+          "created": true,
+          "data": {
+            "alg": "sha256",
+            "exclusions": [
+              {
+                "length": 4,
+                "start": 965
+              },
+              {
+                "length": 2,
+                "start": 977
+              },
+              {
+                "length": 2,
+                "start": 1001
+              },
+              {
+                "length": 1,
+                "start": 1025
+              },
+              {
+                "length": 2,
+                "start": 1061
+              },
+              {
+                "length": 24,
+                "start": 1093
+              },
+              {
+                "length": 24,
+                "start": 1117
+              },
+              {
+                "length": 8,
+                "start": 1141
+              },
+              {
+                "length": 24,
+                "start": 1149
+              },
+              {
+                "length": 8,
+                "start": 1173
+              },
+              {
+                "length": 11,
+                "start": 1181
+              },
+              {
+                "length": 6482,
+                "start": 27908
+              }
+            ],
+            "hash": "b64'xftRtVXi6KUFfe33nPRDIXw4z26ogpidmy0UIG9f+y0='",
+            "pad": "b64'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=='",
+            "pad2": "b64''"
+          },
+          "label": "c2pa.hash.data.part"
+        },
+        {
+          "created": true,
+          "data": {
+            "alg": "sha256",
+            "hash": "b64'oHyUHp2ohV61TU/bNqIHJ9f1z+FqooFNafZUd0jHb7o='",
+            "pad": "b64''"
+          },
+          "instance": 1,
+          "label": "c2pa.hash.data.part"
+        },
+        {
+          "created": true,
+          "data": {
+            "pad": "b64'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=='",
+            "pad2": "b64'AA=='",
+            "parts": [
+              {
+                "hashAssertion": {
+                  "hash": "b64'RxBxVVrw8yLGw3r524lIpwf0Mz5tiT3bcxI1AYL93iA='",
+                  "url": "self#jumbf=c2pa.assertions/c2pa.hash.data.part"
+                },
+                "location": {
+                  "byteOffset": 0,
+                  "length": 3240684
+                },
+                "optional": false
+              },
+              {
+                "hashAssertion": {
+                  "hash": "b64'Rp4NMgp3L/VEsblFYiLvW3DD3S9LDloj5+l+tML5w7o='",
+                  "url": "self#jumbf=c2pa.assertions/c2pa.hash.data.part__1"
+                },
+                "location": {
+                  "byteOffset": 3240684,
+                  "length": 63852
+                },
+                "optional": true
+              }
+            ]
+          },
+          "label": "c2pa.hash.multi-asset"
+        }
+      ],
+      "claim_generator_info": [
+        {
+          "name": "Google C2PA SDK for Android",
+          "version": "912750169:936816820"
+        }
+      ],
+      "claim_version": 2,
+      "instance_id": "d723b489-b31f-1f46-f9d4-447ca3346693",
+      "label": "urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb",
+      "signature_info": {
+        "alg": "Es256",
+        "cert_serial_number": "3554966129619621466270340299537694445445526306",
+        "common_name": "Pixel Camera",
+        "issuer": "Google LLC",
+        "time": "2026-09-10T14:04:44+00:00"
+      }
+    }
+  },
+  "validation_results": {
+    "activeManifest": {
+      "failure": [
+        {
+          "code": "assertion.dataHash.mismatch",
+          "explanation": "data hash exclusion does not match the manifest location in the asset",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.assertions/c2pa.hash.data"
+        },
+        {
+          "code": "assertion.dataHash.mismatch",
+          "explanation": "asset hash error, name: unnamed, error: hash verification( Hashes do not match )",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.assertions/c2pa.hash.data"
+        }
+      ],
+      "informational": [
+        {
+          "code": "assertion.dataHash.additionalExclusionsPresent",
+          "explanation": "extra data hash exclusions found",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.assertions/c2pa.hash.data"
+        }
+      ],
+      "success": [
+        {
+          "code": "timeStamp.validated",
+          "explanation": "timestamp message digest matched: Google Pixel TG4 TSA",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.signature"
+        },
+        {
+          "code": "timeStamp.trusted",
+          "explanation": "timestamp cert trusted: Google Pixel TG4 TSA, trust list: https://raw.githubusercontent.com/c2pa-org/conformance-public/refs/heads/main/trust-list/C2PA-TSA-TRUST-LIST.pem",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.signature"
+        },
+        {
+          "code": "signingCredential.ocsp.notRevoked",
+          "explanation": "certificate not revoked",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.signature"
+        },
+        {
+          "code": "timeStamp.validated",
+          "explanation": "timestamp message digest matched: Google Pixel TG4 TSA",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.signature"
+        },
+        {
+          "code": "timeStamp.trusted",
+          "explanation": "timestamp cert trusted: Google Pixel TG4 TSA, trust list: https://raw.githubusercontent.com/c2pa-org/conformance-public/refs/heads/main/trust-list/C2PA-TSA-TRUST-LIST.pem",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.signature"
+        },
+        {
+          "code": "signingCredential.trusted",
+          "explanation": "signing certificate trusted, found in [https://c2pa.org/trustlist] trust anchors",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.signature"
+        },
+        {
+          "code": "claimSignature.insideValidity",
+          "explanation": "claim signature valid",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.signature"
+        },
+        {
+          "code": "claimSignature.validated",
+          "explanation": "claim signature valid",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.signature"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.actions.v2",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.assertions/c2pa.actions.v2"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.data",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.assertions/c2pa.hash.data"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.data.part",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.assertions/c2pa.hash.data.part"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.data.part__1",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.assertions/c2pa.hash.data.part__1"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.multi-asset",
+          "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.assertions/c2pa.hash.multi-asset"
+        }
+      ]
+    },
+    "specVersion": "2.4.0",
+    "trustListUri": "https://c2pa.org/trustlist"
+  },
+  "validation_state": "Invalid",
+  "validation_status": [
+    {
+      "code": "assertion.dataHash.mismatch",
+      "explanation": "data hash exclusion does not match the manifest location in the asset",
+      "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.assertions/c2pa.hash.data"
+    },
+    {
+      "code": "assertion.dataHash.mismatch",
+      "explanation": "asset hash error, name: unnamed, error: hash verification( Hashes do not match )",
+      "url": "self#jumbf=/c2pa/urn:c2pa:1c168cae-2525-d6f9-7602-44dc34cb3dfb/c2pa.assertions/c2pa.hash.data"
+    }
+  ]
+}
